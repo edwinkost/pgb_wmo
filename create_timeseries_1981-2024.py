@@ -6,8 +6,10 @@ import sys
 import shutil
 
 import numpy as np
+
 import pandas as pd
 import xarray as xr
+# Note: To load pd and xr on Snellius, you can use /home/hydrowld/.conda/envs/qgis_pcraster_lue_etc_2023-10-31
 
 import pcraster as pcr
 import virtualOS as vos
