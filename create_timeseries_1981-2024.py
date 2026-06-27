@@ -9,7 +9,7 @@ import numpy as np
 
 import pandas as pd
 import xarray as xr
-# Note: To load pd and xr on Snellius, you can use /home/hydrowld/.conda/envs/qgis_pcraster_lue_etc_2023-10-31
+# Note: To load pd and xr on Snellius, you can use /home/hydrowld/.conda/envs/qgis_pcraster_lue_etc_2023-10-31 or /home/edwindan/.conda/envs/pgb_extd_v20250418
 
 import pcraster as pcr
 #~ import virtualOS as vos
@@ -43,7 +43,8 @@ wmo_station_table["area_deviation_in_percent"] = pd.Series(dtype = "float")
 # output folder for the time series
 #~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/2nd_try/"
 # ~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417_test/"
-csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
+#~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
+csv_output_folder = "/scratch-shared/edwin/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
 
 
 # ldd and cell areas used in the model
