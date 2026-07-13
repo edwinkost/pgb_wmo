@@ -26,7 +26,7 @@ import pcraster as pcr
 
 # model output folder
 # ~ model_output_folder = "/scratch-shared/edwin/pcrglobwb_wmo_run/v20250417"
-model_output_folder     = "/scratch-shared/edwin/pcrglobwb_wmo_run_2024_extended_1981-2025/wmo_2024_only_2025_version20260711/global/netcdf/"
+model_output_folder     = "/scratch-shared/edwin/pcrglobwb_wmo_run_2024_extended_1981-2025/wmo_2024_only_2025_version20260711/"
 
 
 # WMO table containing station info
@@ -43,10 +43,11 @@ wmo_station_table["model_area_km2"] = pd.Series(dtype = "float")
 wmo_station_table["area_deviation_in_percent"] = pd.Series(dtype = "float")
 
 # output folder for the time series
-#~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/2nd_try/"
+# ~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/2nd_try/"
 # ~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417_test/"
-#~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
-csv_output_folder = "/scratch-shared/edwin/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
+# ~ csv_output_folder = "/scratch-shared/edwindan/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
+# ~ csv_output_folder = "/scratch-shared/edwin/pcrglobwb_for_wmo_timeseries_v20250417/1981-2024/"
+csv_output_folder = "/scratch-shared/edwin/pcrglobwb_for_wmo_timeseries_only_2025_version20260711/2025/"
 
 
 # ldd and cell areas used in the model
